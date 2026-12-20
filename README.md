@@ -1,4 +1,4 @@
-# startup-profit-prediction
+startup_profit_prediction.ipynb
 Startup Profit Prediction using Multiple Linear Regression
 Startup Profit Prediction
 
