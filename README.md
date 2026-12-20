@@ -1,67 +1,53 @@
-startup_profit_prediction.ipynb
-Startup Profit Prediction using Multiple Linear Regression
-Startup Profit Prediction
+# Startup Profit Prediction
 
-Project Overview
+A Machine Learning project that predicts startup profits using Multiple Linear Regression.
 
-This project uses Multiple Linear Regression to predict startup profits based on investment-related factors.
+## Project Overview
+This project analyzes investment factors and predicts startup profits using Python.
 
-Dataset
+## Dataset Features
+- R&D Spend
+- Administration
+- Marketing Spend
+- State
+- Profit (Target)
 
-The dataset contains information about:
+## Project Workflow
+1. Exploratory Data Analysis (EDA)
+2. Data Preprocessing
+3. Correlation Analysis
+4. One-Hot Encoding
+5. Train-Test Split
+6. Multiple Linear Regression
+7. Model Evaluation
 
-R&D Spend
+## Visualizations
 
-Administration
+### Correlation Heatmap
+![Correlation Heatmap](images/correlation_heatmap.png)
 
-Marketing Spend
+### R&D Spend vs Profit
+![R&D Spend vs Profit](images/rd_spend_profit.png)
 
-State
+### Model Evaluation
+![Model Results](images/model_results.png)
 
-Profit
+## Evaluation Metrics
+- MAE: 7,395.43
+- MSE: 84,826,955.03
+- RMSE: 9,210.15
 
-Project Workflow
+Note: R² = 0.9511 represents the training score, not the test score.
 
-Data Exploration and Analysis
+## Technologies
+- Python
+- Pandas
+- NumPy
+- Matplotlib
+- Seaborn
+- Scikit-learn
 
-Data Preprocessing
-
-Correlation Analysis
-
-One-Hot Encoding
-
-Train-Test Split
-
-Multiple Linear Regression
-
-Model Evaluation
-
-Model Evaluation
-
-MAE: 7,395.43
-
-MSE: 84,826,955.03
-
-RMSE: 9,210.15
-
-Note: R² = 0.9511 is the training score, not the test score.
-
-Technologies Used
-
-Python
-
-Pandas
-
-NumPy
-
-Matplotlib
-
-Seaborn
-
-Scikit-learn
-
-Author
-
+## Author
 Mohamed Samir Ibrahim Ali
 
 Computer Science Graduate | Aspiring Machine Learning Engineer
